@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.apexhive-hq/chatatlas",
+  "title": "chatatlas",
+  "description": "Local-first cross-AI search, A->B->C->A topic stitching, and zero-leak stdio MCP server.",
+  "repository": {
+    "url": "https://github.com/apexhive-hq/chatatlas",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "chatatlas",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
